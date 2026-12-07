@@ -1,0 +1,18 @@
+# Compiled files
+*.o
+a.out
+steganography
+
+# Generated stego images
+stego.bmp
+beautiful.bmp
+
+# Generated recovered files
+secret.txt
+myfile.txt
+
+# Editor files
+.vscode/
+.DS_Store
+
+/screenshots/
