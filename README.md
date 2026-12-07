@@ -1,6 +1,6 @@
 # Image Steganography
 
-![Build](https://github.com/adwaithjayan/Image-Steganography/actions/workflows/build.yml/badge.svg) ![Release](https://img.shields.io/github/v/release/adwaithjayan/Image-Steganography) ![Language](https://img.shields.io/github/languages/top/adwaithjayan/Image-Steganography) ![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-blue)
+![Build](https://github.com/adwaithjayan/steganography/actions/workflows/build.yml/badge.svg) ![Release](https://img.shields.io/github/v/release/adwaithjayan/steganography) ![Language](https://img.shields.io/github/languages/top/adwaithjayan/steganography) ![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-blue)
 
 A command-line **Image Steganography application built with C** using the Least Significant Bit (LSB) technique. It allows users to hide secret files inside BMP images and retrieve them later without noticeable changes to the original image.
 
@@ -70,24 +70,24 @@ Only the least significant bit is modified. By changing these bits, secret infor
 
 Demonstrates hiding `secret.txt` inside `beautiful.bmp` and generating the encoded image `stego.bmp`.
 
-![Encoding Process](PASTE_ENCODING_SCREENSHOT_URL_HERE)
+![Encoding Process](https://github.com/user-attachments/assets/bdf7975f-c4e5-40cf-bff5-0c0be34db311)
 
 ### 2. Decoding with Default Output Filename
 
 When the output filename is not provided, the program automatically generates a filename using `secret` and the recovered file extension.
 
-![Decoding Default Filename](PASTE_DEFAULT_DECODE_SCREENSHOT_URL_HERE)
+![Decoding Default Filename](https://github.com/user-attachments/assets/00b96af7-1a80-4438-8b83-ac5ab5a1d997)
 
 ### 3. Decoding with Custom Output Filename
 
 Users can specify a custom filename for the recovered secret file.
 
-![Decoding Custom Filename](PASTE_CUSTOM_DECODE_SCREENSHOT_URL_HERE)
+![Decoding Custom Filename](https://github.com/user-attachments/assets/abc8188a-bb0f-4f55-955d-0e1a55f779b8)
 
 ## Project Structure
 
 ```text
-Image-Steganography/
+steganography/
 │
 ├── main.c
 ├── encode.c
@@ -120,7 +120,7 @@ Image-Steganography/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/adwaithjayan/Image-Steganography.git
+git clone https://github.com/adwaithjayan/steganography.git
 
 cd Image-Steganography
 ```
@@ -219,9 +219,9 @@ Whenever changes are pushed to the `main` branch or a pull request is created, G
 
 Download the latest source release from GitHub:
 
-**[View Latest Release](https://github.com/adwaithjayan/Image-Steganography/releases/latest)**
+**[View Latest Release](https://github.com/adwaithjayan/steganography/releases/latest)**
 
-For previous versions and release notes, visit the [Releases page](https://github.com/adwaithjayan/Image-Steganography/releases).
+For previous versions and release notes, visit the [Releases page](https://github.com/adwaithjayan/steganography/releases).
 
 ## Author
 
